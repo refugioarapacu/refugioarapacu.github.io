@@ -1,0 +1,4 @@
+{
+  "_instrucoes": "Liste aqui as NOITES já reservadas (formato AAAA-MM-DD). Ex.: uma reserva de 05/12 a 07/12 ocupa as noites 2026-12-05 e 2026-12-06.",
+  "ocupadas": []
+}
