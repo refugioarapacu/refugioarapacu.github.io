@@ -871,7 +871,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove(
   const hoje=new Date();hoje.setHours(0,0,0,0);
 
   /* Link do App da Web do Google Apps Script (termina em /exec). Vazio = só usa data/datas-ocupadas.json */
-  const API_RESERVAS='';
+  const API_RESERVAS='https://script.google.com/macros/s/AKfycbxxXcu85xrXPNbEokwDzj6bITt-Ue__X5pCHvAmUbox1ZnkrWACG76cf2NRXhcmNxw62w/exec';
   const HORAS_PRE=48;
   let manuais=new Set(), ocupadas=new Set(), pre=new Set(), locais=new Set();
   const bloqueada=k=>ocupadas.has(k)||pre.has(k);
